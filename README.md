@@ -8,6 +8,15 @@ An end-to-end Machine Learning and Data Engineering pipeline that detects indust
 - **REST API (`src/api.py`):** Production-ready FastAPI service with Pydantic input validation and interactive OpenAPI/Swagger documentation.
 - **Automated Testing (`tests/`):** Unit and integration tests using `pytest` to ensure data quality and prediction reliability.
 - **Containerization (`Dockerfile`):** Ready-to-deploy Docker setup for reproducible execution across environments.
+- **Interactive Engineering Dashboard (`app.py`):** Streamlit web interface enabling domain engineers to simulate live sensor telemetry and inspect real-time SHAP root-cause explanations visually.
+
+## Interactive Dashboard Preview
+![Anomaly Detection Dashboard](dashboard_preview.png)
+
+To launch the interactive dashboard locally:
+```bash
+streamlit run app.py
+```
 
 ## Quickstart
 
